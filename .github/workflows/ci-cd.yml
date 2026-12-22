@@ -18,7 +18,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Test Website
-        run: test -s site/index.html
+        run: test -s site/interview.html
 
       - name: Upload Artifact
         uses: actions/upload-pages-artifact@v3
