@@ -48,7 +48,7 @@ export default function App() {
           </div>
 
           <nav style={styles.navLinks}>
-            <span style={styles.navItem}>โหมดฝึกซ้อม</span>
+            <span style={styles.navItem}>โหมดทดลอง</span>
             <span style={styles.navItem}>คลังคำถาม</span>
             <span style={styles.navItem}>วิเคราะห์ผล</span>
           </nav>
