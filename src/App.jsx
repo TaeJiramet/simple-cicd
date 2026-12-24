@@ -55,7 +55,7 @@ export default function App() {
 
           <div style={styles.liveBadge}>
             <span style={styles.liveDot} />
-            v1.0 • Live CI/CD
+            v2.0 • Live CI/CD
           </div>
         </div>
       </header>
